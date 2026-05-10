@@ -1,0 +1,243 @@
+<% content_for :title, "Uses" %>
+<% content_for :description, "The hardware, software and gear I use day to day." %>
+
+<main id="top" class="max-w-[680px] mx-auto px-6 pt-16 sm:pt-24 pb-24">
+
+  <%# Intro %>
+  <section aria-labelledby="uses-title" class="mb-16 sm:mb-20">
+    <p class="label mb-4"><%= link_to "← Back", root_path, class: "hover:text-accent transition-colors" %></p>
+    <h1 id="uses-title" class="display text-[44px] sm:text-[56px] leading-[1.05] mb-6">
+      Uses. <span class="italic text-mute">The boring honest list.</span>
+    </h1>
+    <p class="text-[17px] text-ink/80 max-w-[52ch]">
+      Tools I actually reach for, not the ones I bought once and forgot. I update this when something changes. Last touched <%= Date.current.strftime("%B %Y") %>.
+    </p>
+  </section>
+
+  <%# DESK / HARDWARE %>
+  <section id="desk" aria-labelledby="desk-title" class="uses-group">
+    <div class="flex items-baseline justify-between mb-4">
+      <h2 id="desk-title" class="display text-[28px]">Desk</h2>
+      <span class="label">Hardware</span>
+    </div>
+
+    <figure class="mb-6">
+      <div class="photo-ph aspect-[16/9] flex items-end p-3 font-mono text-[10px] tracking-wider">
+        DESK · WIDE
+      </div>
+    </figure>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">MacBook Pro 14"</div>
+        <div class="meta">M3 Pro · 36 GB</div>
+      </div>
+      <p class="note">Daily driver for everything Hjarni and Goboony. The fans never come on, which is the whole point.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">LG UltraFine 4K 27"</div>
+        <div class="meta">Single screen</div>
+      </div>
+      <p class="note">One monitor, dead center. I tried two and got worse at finishing things.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Keychron Q1</div>
+        <div class="meta">Brown switches</div>
+      </div>
+      <p class="note">Heavy enough that it stays where I put it. Sounds nice on a wooden desk.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Logitech MX Master 3S</div>
+        <div class="meta">Mouse</div>
+      </div>
+      <p class="note">Boring, perfect. The horizontal scroll wheel is worth the price by itself.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Shure MV7</div>
+        <div class="meta">USB mic</div>
+      </div>
+      <p class="note">For calls and the occasional voice note. Forgiving of a noisy house.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">FlexiSpot E7</div>
+        <div class="meta">Standing desk</div>
+      </div>
+      <p class="note">I sit most of the day and stand for the last hour. The hour I stand is when I close tabs.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Herman Miller Aeron</div>
+        <div class="meta">Used, refurbished</div>
+      </div>
+      <p class="note">Bought it secondhand. The back I would have had without it would have cost more.</p>
+    </div>
+  </section>
+
+  <%# CODE / DEV TOOLS %>
+  <section id="code" aria-labelledby="code-title" class="uses-group">
+    <div class="flex items-baseline justify-between mb-4">
+      <h2 id="code-title" class="display text-[28px]">Code</h2>
+      <span class="label">Dev tools</span>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Cursor</div>
+        <div class="meta">Editor</div>
+      </div>
+      <p class="note">My main editor. I keep a vim-mode plugin enabled so my muscle memory still works.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Ghostty</div>
+        <div class="meta">Terminal</div>
+      </div>
+      <p class="note">Fast, sane defaults, no config rabbit hole. Switched from iTerm2 and never looked back.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Rails 8</div>
+        <div class="meta">Hjarni stack</div>
+      </div>
+      <p class="note">Solid Queue, Solid Cache, Solid Cable. Postgres for everything. No Redis, no extra ops surface.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Postgres</div>
+        <div class="meta">Database</div>
+      </div>
+      <p class="note">Hosted on a single beefy box. Pgvector for the embeddings, plain old SQL for the rest.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Tailwind CSS</div>
+        <div class="meta">Styling</div>
+      </div>
+      <p class="note">It is what I reach for now, including this site. I write a few utility classes of my own and stop there.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Hetzner</div>
+        <div class="meta">Hosting</div>
+      </div>
+      <p class="note">Dedicated boxes in Falkenstein. Cheap, fast, predictable. Kamal does the deploys.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">GitHub</div>
+        <div class="meta">Repo + Actions</div>
+      </div>
+      <p class="note">Code, CI, releases. Nothing exotic.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Linear</div>
+        <div class="meta">Tracking</div>
+      </div>
+      <p class="note">For Goboony work. For Hjarni I use a single text file.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Hjarni</div>
+        <div class="meta">My own dogfood</div>
+      </div>
+      <p class="note">Where I keep notes, drafts, design references and decisions. If it breaks, I notice fast.</p>
+    </div>
+  </section>
+
+  <%# FIRE / COOKING %>
+  <section id="fire" aria-labelledby="fire-title" class="uses-group">
+    <div class="flex items-baseline justify-between mb-4">
+      <h2 id="fire-title" class="display text-[28px]">Fire</h2>
+      <span class="label">Cooking gear</span>
+    </div>
+
+    <figure class="mb-6">
+      <div class="photo-ph aspect-[3/2] flex items-end p-3 font-mono text-[10px] tracking-wider">
+        FIRE · CLOSE
+      </div>
+    </figure>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Weber Master-Touch 57</div>
+        <div class="meta">Kettle</div>
+      </div>
+      <p class="note">My all-rounder. Two-zone setup with a chimney starter, that is most of what I do.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Open fire pit</div>
+        <div class="meta">Backyard</div>
+      </div>
+      <p class="note">A simple steel ring with a height-adjustable grate. Lamb shoulder, sourdough, vegetables, in roughly that order of frequency.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Lump charcoal</div>
+        <div class="meta">No briquettes</div>
+      </div>
+      <p class="note">Cleaner taste, hotter sear, faster start. The bag is half the size of briquettes for the same heat.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Lodge cast iron skillet</div>
+        <div class="meta">12 inch</div>
+      </div>
+      <p class="note">Goes from coals to table. Heavy enough to be the only pan I bring camping.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Opinel No. 12</div>
+        <div class="meta">Kitchen knife</div>
+      </div>
+      <p class="note">Cheap, sharp, easy to maintain. I have a fancier knife, this is the one I use.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Thermapen ONE</div>
+        <div class="meta">Thermometer</div>
+      </div>
+      <p class="note">The single biggest jump in my cooking was learning to actually measure temperature.</p>
+    </div>
+
+    <div class="uses-item">
+      <div>
+        <div class="name">Maldon salt</div>
+        <div class="meta">Finishing</div>
+      </div>
+      <p class="note">If a thing tastes flat, it is almost always salt. Then acid. Then salt again.</p>
+    </div>
+  </section>
+
+  <section class="mt-20">
+    <p class="text-mute text-[14px] max-w-[52ch]">
+      Inspired by <a href="https://usesthis.com" class="ilink">usesthis.com</a>. No affiliate links here, just things I like.
+    </p>
+  </section>
+
+</main>

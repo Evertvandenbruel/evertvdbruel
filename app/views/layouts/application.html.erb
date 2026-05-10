@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title><%= content_for?(:title) ? "#{content_for(:title)} — Evert Vandenbruel" : "Evert Vandenbruel" %></title>
+    <meta name="description" content="<%= content_for?(:description) ? content_for(:description) : 'Evert Vandenbruel. Solo founder of Hjarni, product engineer at Goboony. Based in Heist-op-den-Berg, Belgium.' %>">
+    <meta name="author" content="Evert Vandenbruel">
+
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body class="font-sans text-[16px] leading-[1.65]">
+    <header class="topnav" data-controller="topnav">
+      <div class="max-w-[680px] mx-auto px-6 py-4 flex items-baseline justify-between">
+        <%= link_to "Evert Vandenbruel", root_path(anchor: "top"), class: "display text-[20px] tracking-tight" %>
+        <nav class="hidden sm:flex gap-6 label">
+          <%= link_to "Now", root_path(anchor: "now"), class: "hover:text-accent transition-colors" %>
+          <%= link_to "Projects", root_path(anchor: "projects"), class: "hover:text-accent transition-colors" %>
+          <%= link_to "About", root_path(anchor: "about"), class: "hover:text-accent transition-colors" %>
+          <% if current_page?(uses_path) %>
+            <%= link_to "Uses", uses_path, class: "text-accent", "aria-current": "page" %>
+          <% else %>
+            <%= link_to "Uses", uses_path, class: "hover:text-accent transition-colors" %>
+          <% end %>
+          <%= link_to "Contact", root_path(anchor: "contact"), class: "hover:text-accent transition-colors" %>
+        </nav>
+      </div>
+    </header>
+
+    <%= yield %>
+
+    <footer class="max-w-[680px] mx-auto px-6 pb-12 pt-8 border-t border-rule">
+      <div class="flex items-baseline justify-between text-mute label">
+        <span>&copy; <%= Date.current.year %> Evert Vandenbruel</span>
+        <a href="#top" class="hover:text-accent transition-colors">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

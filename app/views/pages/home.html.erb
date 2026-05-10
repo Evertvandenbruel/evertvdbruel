@@ -1,0 +1,223 @@
+<% content_for :head do %>
+  <meta property="og:title" content="Evert Vandenbruel">
+  <meta property="og:description" content="Solo founder of Hjarni. Product engineer at Goboony. Based in Belgium.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://evertvdbruel.com">
+<% end %>
+
+<main id="top" class="max-w-[680px] mx-auto px-6 pt-16 sm:pt-24 pb-24">
+
+  <%# HERO %>
+  <section aria-labelledby="hero-title" class="mb-24 sm:mb-32">
+    <div class="flex flex-col-reverse sm:flex-row sm:items-end gap-8 sm:gap-10">
+      <div class="flex-1">
+        <p class="label mb-4">Heist-op-den-Berg, Belgium</p>
+        <h1 id="hero-title" class="display text-[44px] sm:text-[56px] leading-[1.05] mb-6">
+          Hi, I&rsquo;m Evert. <span class="italic text-mute">I build small, useful software.</span>
+        </h1>
+        <p class="text-[17px] text-ink/80 max-w-[52ch]">
+          Currently building <a href="https://hjarni.com" class="ilink">Hjarni</a>,
+          an AI-native knowledge base. By day I&rsquo;m a product engineer at <a href="https://goboony.com" class="ilink">Goboony</a>.
+        </p>
+      </div>
+
+      <figure class="shrink-0">
+        <div class="photo-ph w-[140px] h-[140px] sm:w-[180px] sm:h-[180px] rounded-full overflow-hidden flex items-center justify-center font-mono text-[10px] tracking-wider" aria-label="Portrait of Evert">
+          PORTRAIT
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <%# NOW %>
+  <section id="now" aria-labelledby="now-title" class="mb-24 sm:mb-32">
+    <div class="flex items-center gap-3 mb-6">
+      <span class="pulse" aria-hidden="true"></span>
+      <h2 id="now-title" class="label !text-ink">Now <span class="text-mute font-normal normal-case tracking-normal">— <span data-controller="season"><%= "#{current_season} #{Date.current.year}" %></span></span></h2>
+    </div>
+
+    <ul class="space-y-3 text-[17px] text-ink/85">
+      <li class="flex gap-4">
+        <span class="text-accent select-none mt-[2px]">→</span>
+        <span>Shipping Hjarni v1. Rewriting the MCP server to handle larger workspaces.</span>
+      </li>
+      <li class="flex gap-4">
+        <span class="text-accent select-none mt-[2px]">→</span>
+        <span>Helping the team at Goboony rethink the booking flow.</span>
+      </li>
+      <li class="flex gap-4">
+        <span class="text-accent select-none mt-[2px]">→</span>
+        <span>Riding the gravel bike most weekends. Slowly preparing for a longer ride this summer.</span>
+      </li>
+      <li class="flex gap-4">
+        <span class="text-accent select-none mt-[2px]">→</span>
+        <span>Planning a family camper trip through Sweden in August.</span>
+      </li>
+      <li class="flex gap-4">
+        <span class="text-accent select-none mt-[2px]">→</span>
+        <span>Cooking more over fire. Slow lamb shoulder is the current obsession.</span>
+      </li>
+    </ul>
+  </section>
+
+  <%# PROJECTS %>
+  <section id="projects" aria-labelledby="projects-title" class="mb-24 sm:mb-32">
+    <h2 id="projects-title" class="label mb-8">Projects</h2>
+
+    <div class="project">
+      <div class="flex items-baseline justify-between gap-4 mb-2">
+        <h3 class="display text-[28px] leading-tight">
+          <a href="https://hjarni.com" class="hover:text-accent transition-colors">Hjarni</a>
+        </h3>
+        <span class="label">2025, ongoing</span>
+      </div>
+      <p class="text-mute font-mono text-[12px] mb-4">Solo founder. Rails 8, Postgres, MCP.</p>
+      <p class="text-[17px] text-ink/85 mb-3">
+        An AI-native knowledge base with a built-in MCP server. Your notes, docs and bookmarks become a context source any AI tool can talk to. I write the code, the copy and answer the support email.
+      </p>
+      <p>
+        <a href="https://hjarni.com" class="ilink">hjarni.com <span aria-hidden="true">↗</span></a>
+      </p>
+    </div>
+
+    <div class="project">
+      <div class="flex items-baseline justify-between gap-4 mb-2">
+        <h3 class="display text-[28px] leading-tight">
+          <a href="https://aviberekenen.nl" class="hover:text-accent transition-colors">AVI berekenen</a>
+        </h3>
+        <span class="label">2026, ongoing</span>
+      </div>
+      <p class="text-mute font-mono text-[12px] mb-4">Side project. Dutch.</p>
+      <p class="text-[17px] text-ink/85 mb-3">
+        A free tool that estimates the AVI reading level of Dutch texts. Teachers and parents paste a passage or upload a photo of a page — OCR pulls the words, a scorer puts it on the AVI scale.
+      </p>
+      <p>
+        <a href="https://aviberekenen.nl" class="ilink">aviberekenen.nl <span aria-hidden="true">↗</span></a>
+      </p>
+    </div>
+
+    <div class="project">
+      <div class="flex items-baseline justify-between gap-4 mb-2">
+        <h3 class="display text-[28px] leading-tight">
+          <a href="https://goboony.com" class="hover:text-accent transition-colors">Goboony</a>
+        </h3>
+        <span class="label">2023, ongoing</span>
+      </div>
+      <p class="text-mute font-mono text-[12px] mb-4">Product engineer.</p>
+      <p class="text-[17px] text-ink/85">
+        Peer-to-peer campervan rental across Europe. I work across the stack on search, trust and the host experience. The job pairs well with the side project: I get to see how a real two-sided marketplace operates from the inside.
+      </p>
+    </div>
+  </section>
+
+  <%# FIELD NOTES %>
+  <section id="field-notes" aria-labelledby="fn-title" class="mb-24 sm:mb-32">
+    <div class="flex items-baseline justify-between mb-6">
+      <h2 id="fn-title" class="label">Field notes</h2>
+      <span class="label text-mute">A few photos</span>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
+      <figure class="col-span-2 sm:col-span-2 sm:row-span-2">
+        <div class="photo-ph aspect-[4/3] sm:aspect-[5/4] flex items-end p-3 font-mono text-[10px] tracking-wider">
+          ROADTRIP · LANDSCAPE
+        </div>
+      </figure>
+      <figure>
+        <div class="photo-ph aspect-square flex items-end p-3 font-mono text-[10px] tracking-wider">
+          FIRE
+        </div>
+      </figure>
+      <figure>
+        <div class="photo-ph aspect-square flex items-end p-3 font-mono text-[10px] tracking-wider">
+          DESK
+        </div>
+      </figure>
+      <figure>
+        <div class="photo-ph aspect-[4/5] flex items-end p-3 font-mono text-[10px] tracking-wider">
+          CAMPER
+        </div>
+      </figure>
+      <figure>
+        <div class="photo-ph aspect-[4/5] flex items-end p-3 font-mono text-[10px] tracking-wider">
+          FAMILY · SILHOUETTE
+        </div>
+      </figure>
+      <figure class="col-span-2 sm:col-span-1">
+        <div class="photo-ph aspect-[4/5] flex items-end p-3 font-mono text-[10px] tracking-wider">
+          FIRE · LAMB
+        </div>
+      </figure>
+    </div>
+
+    <p class="text-mute text-[14px] mt-4 max-w-[52ch]">Mostly camper trips, gravel days, and dinner over coals. Not a portfolio, just a record.</p>
+  </section>
+
+  <%# ABOUT %>
+  <section id="about" aria-labelledby="about-title" class="mb-24 sm:mb-32">
+    <h2 id="about-title" class="label mb-6">About</h2>
+
+    <div class="space-y-5 text-[17px] text-ink/85">
+      <p>
+        I grew up in a small town in Belgium and never really left. I live in Heist-op-den-Berg with my family. Most days look the same in the good way: coffee, code, a walk, dinner, repeat.
+      </p>
+      <p>
+        I&rsquo;ve been writing software professionally for about a decade. I started on the agency side, moved to product work, and now split my time between Goboony and Hjarni. I like working close to the user and far from the meeting room.
+      </p>
+      <p>
+        Outside of a screen I ride a <span class="font-medium">Canyon Grizl 7</span> on the gravel roads around the Kempen. I&rsquo;m slow but consistent. We have a small camper that we use to get further out, and we&rsquo;re plotting a longer trip through Sweden this August with the kids.
+      </p>
+      <p>
+        I cook over fire whenever the weather lets me. It&rsquo;s the only hobby I have that punishes me for being on my phone, which is probably why I keep at it.
+      </p>
+    </div>
+  </section>
+
+  <%# CONTACT %>
+  <section id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title" class="label mb-6">Contact</h2>
+
+    <p class="text-[17px] text-ink/85 mb-6 max-w-[52ch]">
+      Best way to reach me is email. I read everything, I reply to most of it, eventually.
+    </p>
+
+    <ul class="contact-list grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-[16px]">
+      <li>
+        <a href="mailto:hello@evertvdbruel.com">
+          <span class="font-mono text-[12px] text-mute w-16 inline-block">email</span>
+          hello@evertvdbruel.com
+          <span class="arr" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://hjarni.com">
+          <span class="font-mono text-[12px] text-mute w-16 inline-block">hjarni</span>
+          hjarni.com
+          <span class="arr" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/evertvdbruel" rel="me">
+          <span class="font-mono text-[12px] text-mute w-16 inline-block">github</span>
+          @evertvdbruel
+          <span class="arr" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://x.com/evertvdbruel" rel="me">
+          <span class="font-mono text-[12px] text-mute w-16 inline-block">x</span>
+          @evertvdbruel
+          <span class="arr" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/evertvdbruel" rel="me">
+          <span class="font-mono text-[12px] text-mute w-16 inline-block">linkedin</span>
+          /in/evertvdbruel
+          <span class="arr" aria-hidden="true">↗</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+</main>
